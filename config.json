@@ -1,0 +1,10 @@
+{
+  "filename": "text.txt",
+  "target_lang": "uk",
+  "output": "screen",
+  "limits": {
+    "max_chars": 600,
+    "max_words": 100,
+    "max_sentences": 5
+  }
+}
